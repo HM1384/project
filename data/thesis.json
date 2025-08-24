@@ -1,0 +1,9 @@
+[
+    {
+        "thesis_id": "TH002",
+        "title": "Machine Learning in Medicine",
+        "student_id": "STU002",
+        "teacher_id": "TEA002",
+        "status": "rejected"
+    }
+]
